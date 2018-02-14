@@ -22,7 +22,7 @@
 
     `You can now start the wallet again.`
 
-`Now, if you face a corrupt blockchain issue again (as in Question 1 above), you can close the wallet then delete the 2 folders (chainstate & blocks), copy over the good backup blocks & chainstate folders to it, then restart the wallet.`
+`Now, if you face a corrupt blockchain issue again, you can close the wallet then delete the 2 folders (chainstate & blocks), copy over the good backup blocks & chainstate folders to it, then restart the wallet.`
 
 ### Where is my wallet.dat, blockchain and conf files located?
 
