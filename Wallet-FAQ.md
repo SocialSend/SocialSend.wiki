@@ -29,12 +29,12 @@
 `By default, they are located in the following locations for each OS type:`
 
 `Windows`
-`Go to Start > Run > %APPDATA%\PIVX`
+`Go to Start > Run > %APPDATA%\SEND`
 `(or just enter the above path in explorer)`
 
 `OSX`
-`~/Library/Application Support/PIVX`
-`(/Users/“username”/Library/Application Support/PIVX)`
+`~/Library/Application Support/SEND`
+`(/Users/“username”/Library/Application Support/SEND)`
 
 `Linux`
 
