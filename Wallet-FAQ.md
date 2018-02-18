@@ -1,5 +1,13 @@
 ## Frequently Asked Questions
 
+### My wallet will not sync
+
+Versions 1.0.0.7 and earlier currently have sync problems.  To fix the problem, on the GUI wallet goto TOOLS --> Debug Console and type:
+     > addnode  76.8.60.138 add
+Or from CLI wallet:
+     > send-cli addnode 76.8.60.138 add
+Then wait a couple minutes and it will start syncing.
+
 ### I’m seeing a lot of conflicted and/or orphan transactions as a result of staking but not winning those blocks. Is there a way to clean them up and not show them? I don’t like seeing them.
 
 `Yes, there is a simple way and it doesn’t (or shouldn’t) affect your coin balance.`
