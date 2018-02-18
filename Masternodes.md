@@ -4,6 +4,7 @@
 
 Windows:
 > Check out [this guide](https://www.ssh.com/ssh/putty/windows/puttygen).
+
 Linux/Mac:
 > * In the terminal type: "ssh-keygen -t rsa -b 4096 -f ~/.ssh/myvps"
 > * Follow prompts (I suggest adding a password when prompted)
