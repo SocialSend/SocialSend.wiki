@@ -1,1 +1,1 @@
-| [HOME](https://github.com/SocialSend/SocialSend/wiki) | [MASTERNODE](https://github.com/SocialSend/SocialSend/wiki/Masternodes) | [WALLET FAQ](https://github.com/SocialSend/SocialSend/wiki/Wallet-FAQ) |
+| [HOME](https://github.com/SocialSend/SocialSend/wiki) | [GENERAL FAQ](https://github.com/SocialSend/SocialSend/wiki/General-FAQ) | [MASTERNODE](https://github.com/SocialSend/SocialSend/wiki/Masternodes) | [WALLET FAQ](https://github.com/SocialSend/SocialSend/wiki/Wallet-FAQ) |
