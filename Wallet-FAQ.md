@@ -4,11 +4,11 @@
 
 Versions 1.0.0.7 and earlier currently have sync problems.  To fix the problem, on the GUI wallet goto TOOLS --> Debug Console and type:
 
-     > addnode 76.8.60.138 add
+     addnode 76.8.60.138 add
 
 Or from CLI wallet:
 
-     > send-cli addnode 76.8.60.138 add
+     send-cli addnode 76.8.60.138 add
 
 Then wait a couple minutes and it will start syncing.
 
