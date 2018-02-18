@@ -1,1 +1,0 @@
-[HOME](https://github.com/SocialSend/SocialSend/wiki) | [MASTERNODE](https://github.com/SocialSend/SocialSend/wiki/Masternodes)
