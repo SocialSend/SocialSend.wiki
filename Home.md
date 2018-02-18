@@ -4,3 +4,4 @@ Check back often, as I will be upgrading the wiki regularly!
 
 If you are having wallet issued, check out the [wallet FAQ](https://github.com/SocialSend/SocialSend/wiki/Wallet-FAQ).
 
+For masternode help please check [here](https://github.com/SocialSend/SocialSend/wiki/Masternodes).
