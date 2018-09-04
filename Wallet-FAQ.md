@@ -4,11 +4,11 @@
 
 Versions 1.0.0.7 and earlier currently have sync problems.  To fix the problem, on the GUI wallet goto TOOLS --> Debug Console and type:
 
-     addnode 76.8.60.138 add
+     addnode 140.82.15.8 add
 
 Or from CLI wallet:
 
-     send-cli addnode 76.8.60.138 add
+     send-cli addnode 140.82.15.8 add
 
 Then wait a couple minutes and it will start syncing.
 
@@ -26,7 +26,7 @@ Then wait a couple minutes and it will start syncing.
 
 `After a successful full resync, and if your wallet it working fine, you can make a backup of the good blockchain by following these steps below:`
 
-    `Close your wallet gracefully (File -> Exit or ./pivx-cli stop)`
+    `Close your wallet gracefully (File -> Exit or ./send-cli stop)`
 
     `Go to your blockchain data directory. (default directories listed below)`
 
