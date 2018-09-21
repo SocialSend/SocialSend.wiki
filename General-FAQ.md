@@ -4,6 +4,6 @@ SEND coin was pre-mined so we could swap coin holders from PIEX.  The swap was c
 
 ### Where can I find the current reward payouts?
 
-You can find a spreadsheet [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vTB2dKDCc8rsotlbDGe7wKL3JLqZR9nWkqWJgmyGp_PJv7lUxMqWr9luJIbL1TSCzxqIKlkxpVsLt1C/pubhtml).
+You can find a spreadsheet [here](https://docs.google.com/spreadsheets/d/1O0pe0cW3qGtcEhIFHwGryFHElxkleBK38FuWw1LKhto/edit?usp=sharing).
 
 
